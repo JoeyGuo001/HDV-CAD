@@ -1,0 +1,10 @@
+name: hdv-cad
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - pythonocc-core=7.9.3
+  - pip
+  - pip:
+      - -r requirements.txt

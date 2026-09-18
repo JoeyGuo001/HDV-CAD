@@ -1,0 +1,1 @@
+A solid cylinder of radius 5 and height 10, centered on the Z axis, with its bottom face on the XY plane at z=0.

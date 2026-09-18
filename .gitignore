@@ -1,0 +1,22 @@
+# Local credentials and machine-specific configuration
+.env
+.env.*
+!.env.example
+config.local.json
+*.pem
+*.key
+
+# Runtime output and caches
+outputs/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+.cache/
+.DS_Store
+core
+core.*
+*.tmp
+*.tmp.npy

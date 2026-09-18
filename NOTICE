@@ -1,0 +1,20 @@
+HDV-CAD incorporates runtime code, SSR knowledge constraints and a local Text2SSR
+retrieval corpus from the supplied Seek-CAD / HybridPipeline project.
+The original MIT license and Copyright (c) 2026 Sunny-Hack are preserved in LICENSE.
+
+Seek-CAD reference (metadata retained from the supplied project's README):
+Xueyang Li, Jiahao Li, Yu Song, Yunzhong Lou, Xiangdong Zhou.
+Seek-CAD: A Self-refined Generative Modeling for 3D Parametric CAD Using Local
+Inference via DeepSeek. ICLR 2026.
+https://openreview.net/forum?id=PzIc2TxhwN
+
+The corpus preserves its original Text2SSR source_file/source_index fields.
+This packaging does not grant additional rights in upstream data or third-party
+components. Upstream notices and applicable data terms continue to apply.
+
+External dependencies and model weights retain their own licenses:
+- pythonocc-core: https://github.com/tpaviot/pythonocc-core
+- Open CASCADE Technology: https://dev.opencascade.org/
+- BGE-M3 / FlagEmbedding: https://huggingface.co/BAAI/bge-m3
+- PyTorch: https://github.com/pytorch/pytorch
+- PySide6 / Qt for Python: https://doc.qt.io/qtforpython-6/

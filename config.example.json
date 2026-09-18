@@ -1,0 +1,34 @@
+{
+  "qwen": {
+    "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "code_model": "qwen3-coder-plus",
+    "vlm_model": "qwen3-vl-plus",
+    "timeout": 180,
+    "code_max_tokens": 1800,
+    "vlm_max_tokens": 1200,
+    "code_temperature": 0.0,
+    "vlm_temperature": 0.0,
+    "code_json_mode": false,
+    "vlm_json_mode": false,
+    "format_repair_attempts": 1,
+    "format_repair_max_tokens": 512,
+    "max_cot_chars": 20000
+  },
+  "generation": {
+    "rag_top_k": 3,
+    "lambda_weight": 0.3,
+    "deepseek_timeout": 180,
+    "deepseek_max_tokens": null,
+    "deepseek_temperature": 0.7,
+    "max_refinement_rounds": 2,
+    "semantic_soft_threshold": 0.8,
+    "syntax_repair_attempts": 1
+  },
+  "retrieval": {
+    "model": "BAAI/bge-m3",
+    "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+    "device": "cpu"
+  },
+  "render_prefix": "candidate",
+  "export_step": true
+}

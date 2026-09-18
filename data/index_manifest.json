@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "model": "BAAI/bge-m3",
+  "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "rows": 10000,
+  "dimensions": 1024,
+  "dtype": "float32",
+  "normalized": true,
+  "database_sha256": "d685f3aed672b3d7b781e674030121714f508449caa6d4e4582d7d00fb1dc808",
+  "embeddings_sha256": "c294596b51dab4f3d223d84fc92aef35c3b40056a041e8715a70abaad544e883",
+  "row_order": "Same as rag_database.jsonl; each vector encodes that row's description",
+  "encoding": {
+    "use_fp16": false,
+    "max_length": 8192
+  }
+}

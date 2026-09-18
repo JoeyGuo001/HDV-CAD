@@ -1,0 +1,11 @@
+# Versions used for the local runtime verification. PythonOCC is installed via conda.
+numpy==2.4.3
+Pillow==12.2.0
+torch==2.6.0
+transformers==5.8.1
+FlagEmbedding==1.4.0
+sentence-transformers==5.5.0
+huggingface-hub==1.14.0
+peft==0.19.1
+datasets==4.8.5
+PySide6==6.10.1; sys_platform == "darwin"

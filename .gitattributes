@@ -1,0 +1,8 @@
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.npy binary
+*.png binary
+# Preserve exact corpus bytes on Windows too: the index is bound to its SHA-256.
+data/rag_database.jsonl -text
