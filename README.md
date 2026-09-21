@@ -6,6 +6,9 @@
 
 本仓库包含完整推理流程、本地混合检索数据库（包括 BGE-M3 向量索引）和 PythonOCC 建模组件。
 
+生成模型展示：
+![HDV-CAD showcase](docs/showcase.png)
+
 ## 快速开始
 
 ### 1. 安装环境
