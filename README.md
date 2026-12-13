@@ -1,6 +1,6 @@
 # HDV-CAD
 
-[英文论文（PDF）](docs/HDV-CAD.pdf)
+## [Paper](docs/HDV-CAD.pdf)
 
 **基于异构双判别器的自优化三维参数化 CAD 建模。** HDV-CAD 将自然语言需求转换为可编辑的 SSR 代码和 STEP 模型：先从本地 CAD 语料检索示例，再由生成模型构建候选，结合代码语义与分步图像进行核查，最多执行两轮反馈修正。整个过程无需训练或微调模型。
 
@@ -10,17 +10,6 @@
 
 生成模型展示：
 ![HDV-CAD showcase](docs/showcase.png)
-
-## Paper
-
-**[HDV-CAD: A Multi-Agent Approach to Self-Refining Generative Modeling for 3D Parametric CAD](docs/HDV-CAD.pdf)**
-
-Ziyi Guo<sup>1</sup>, Weize Quan<sup>2</sup>, Weiming Dong<sup>2</sup> · September 2026
-
-<sup>1</sup> School of Artificial Intelligence, University of Chinese Academy of Sciences<br>
-<sup>2</sup> Institute of Automation, Chinese Academy of Sciences
-
-这份英文预印本译自第一作者的科研实践报告，介绍了代码语义与分步视觉双判别机制、置信度融合规则，以及生成实验和消融实验的结果。
 
 ## 快速开始
 
