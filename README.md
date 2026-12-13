@@ -15,9 +15,12 @@
 
 **[HDV-CAD: A Multi-Agent Approach to Self-Refining Generative Modeling for 3D Parametric CAD](docs/HDV-CAD.pdf)**
 
-Ziyi Guo · University of Chinese Academy of Sciences · September 2026
+Ziyi Guo<sup>1</sup>, Weize Quan<sup>2</sup>, Weiming Dong<sup>2</sup> · September 2026
 
-这份英文预印本译自作者的科研实践报告，介绍了代码语义与分步视觉双判别机制、置信度融合规则，以及生成实验和消融实验的结果。
+<sup>1</sup> School of Artificial Intelligence, University of Chinese Academy of Sciences<br>
+<sup>2</sup> Institute of Automation, Chinese Academy of Sciences
+
+这份英文预印本译自第一作者的科研实践报告，介绍了代码语义与分步视觉双判别机制、置信度融合规则，以及生成实验和消融实验的结果。
 
 ## 快速开始
 
